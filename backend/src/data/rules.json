@@ -1,0 +1,110 @@
+[
+  {
+    "rule_id": "R-01",
+    "label": "Aadhaar linked to UAN",
+    "source_confidence": "VERIFIED",
+    "recommended_action": "Link/verify your Aadhaar with your UAN in Profile/KYC.",
+    "user_facing_explanation": "Your PF account isn't yet linked to your Aadhaar. Most online claims — including yours — need this before they can be processed automatically.",
+    "fix_target": "kyc.aadhaar_seeded",
+    "confidence_status": "VERIFIED"
+  },
+  {
+    "rule_id": "R-02",
+    "label": "PAN linked to UAN",
+    "source_confidence": "VERIFIED",
+    "recommended_action": "Link/verify your PAN in Profile/KYC.",
+    "user_facing_explanation": "Your PAN isn't linked yet. Online claims typically need a verified PAN on the account.",
+    "fix_target": "kyc.pan_linked",
+    "confidence_status": "VERIFIED"
+  },
+  {
+    "rule_id": "R-03",
+    "label": "Bank account and IFSC verified",
+    "source_confidence": "VERIFIED",
+    "recommended_action": "Verify your bank account and IFSC in Profile/KYC.",
+    "user_facing_explanation": "EPFO needs a verified bank account to credit your withdrawal. A mismatch or unverified account commonly blocks settlement.",
+    "fix_target": "kyc.bank_verified",
+    "confidence_status": "VERIFIED"
+  },
+  {
+    "rule_id": "R-04",
+    "label": "Minimum 12 months' service for partial withdrawal",
+    "source_confidence": "PARTIALLY VERIFIED",
+    "recommended_action": "Wait until 12 months of service, or use a full-settlement path if you have exited.",
+    "user_facing_explanation": "This is an example rule based on secondary 2026 explainers: partial withdrawals generally need 12 months of service. Confirm the exact figure on the official portal.",
+    "fix_target": "approx_service_months",
+    "confidence_status": "PARTIALLY_VERIFIED"
+  },
+  {
+    "rule_id": "R-05",
+    "label": "25% minimum balance retained",
+    "source_confidence": "PARTIALLY VERIFIED",
+    "recommended_action": "Reduce the requested amount so at least 25% of the balance remains.",
+    "user_facing_explanation": "This is an example rule: partial withdrawals typically cannot take more than 75% of the eligible balance. Confirm the exact cap on the official portal.",
+    "fix_target": "requested_amount",
+    "confidence_status": "PARTIALLY_VERIFIED"
+  },
+  {
+    "rule_id": "R-06",
+    "label": "Employer KYC approval",
+    "source_confidence": "NEEDS VERIFICATION",
+    "recommended_action": "Ask your employer to confirm KYC digitally — and treat this as a maybe, not a hard block.",
+    "user_facing_explanation": "Sources disagree on whether employer digital KYC approval is still required. This is flagged as a warning only, never a hard fail. Confirm on the official portal for your case.",
+    "fix_target": "kyc.employer_kyc_approved",
+    "confidence_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "rule_id": "R-07",
+    "label": "Category matches stated purpose",
+    "source_confidence": "VERIFIED",
+    "recommended_action": "Reconfirm the withdrawal category that matches your purpose.",
+    "user_facing_explanation": "Your stated reason may map to a different 2026 category than the one selected. This is a routing check, not an eligibility fail.",
+    "fix_target": null,
+    "confidence_status": "VERIFIED"
+  },
+  {
+    "rule_id": "R-08",
+    "label": "Auto-settlement threshold (₹5 lakh)",
+    "source_confidence": "PARTIALLY VERIFIED",
+    "recommended_action": null,
+    "user_facing_explanation": "Claims up to ₹5 lakh with complete KYC are often described as eligible for fast auto-settlement. Treat the timeline as illustrative.",
+    "fix_target": null,
+    "confidence_status": "PARTIALLY_VERIFIED"
+  },
+  {
+    "rule_id": "R-09",
+    "label": "Unemployment waiting period for full settlement",
+    "source_confidence": "NEEDS VERIFICATION",
+    "recommended_action": "Confirm the exact waiting period on the official portal.",
+    "user_facing_explanation": "Illustrative example, confirm exact rule on the official portal: sources conflict on how long you must wait after exit for full settlement, and on the 75%/100% split.",
+    "fix_target": null,
+    "confidence_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "rule_id": "R-10",
+    "label": "EPS 36-month waiting period",
+    "source_confidence": "NEEDS VERIFICATION",
+    "recommended_action": "Confirm EPS withdrawal waiting rules on the official portal.",
+    "user_facing_explanation": "Illustrative example, confirm exact rule on the official portal: one source states EPS withdrawal now requires 36 months after exit.",
+    "fix_target": null,
+    "confidence_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "rule_id": "R-11",
+    "label": "Multiple or unmerged UAN",
+    "source_confidence": "VERIFIED",
+    "recommended_action": "Start a transfer to merge your prior UAN into the current one.",
+    "user_facing_explanation": "PF balances under more than one UAN often delay claims until they are transferred or merged.",
+    "fix_target": "prior_uan_count",
+    "confidence_status": "VERIFIED"
+  },
+  {
+    "rule_id": "R-12",
+    "label": "E-Nomination filed",
+    "source_confidence": "VERIFIED",
+    "recommended_action": "File or update your e-Nomination.",
+    "user_facing_explanation": "E-Nomination is mandatory under the EPF Scheme, 2026. This is a reminder only and does not block your claim.",
+    "fix_target": "nomination_filed",
+    "confidence_status": "VERIFIED"
+  }
+]

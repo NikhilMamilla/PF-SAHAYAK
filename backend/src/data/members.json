@@ -1,0 +1,74 @@
+[
+  {
+    "member_id": "demo-001",
+    "display_name": "Nikhil Mamilla",
+    "masked_uan": "XXXX XXXX 2849",
+    "kyc": {
+      "aadhaar_seeded": true,
+      "pan_linked": true,
+      "bank_verified": true,
+      "bank_ifsc_mismatch": false,
+      "employer_kyc_approved": true
+    },
+    "approx_service_months": 34,
+    "total_balance": 412000,
+    "prior_uan_count": 0,
+    "nomination_filed": true,
+    "months_since_exit": null,
+    "employment_status": "employed"
+  },
+  {
+    "member_id": "demo-002",
+    "display_name": "Yagna Sri Hasa",
+    "masked_uan": "XXXX XXXX 5512",
+    "kyc": {
+      "aadhaar_seeded": false,
+      "pan_linked": true,
+      "bank_verified": true,
+      "bank_ifsc_mismatch": false,
+      "employer_kyc_approved": true
+    },
+    "approx_service_months": 34,
+    "total_balance": 412000,
+    "prior_uan_count": 0,
+    "nomination_filed": true,
+    "months_since_exit": null,
+    "employment_status": "employed"
+  },
+  {
+    "member_id": "demo-003",
+    "display_name": "Sreemouna Gopireddy",
+    "masked_uan": "XXXX XXXX 7730",
+    "kyc": {
+      "aadhaar_seeded": false,
+      "pan_linked": true,
+      "bank_verified": false,
+      "bank_ifsc_mismatch": false,
+      "employer_kyc_approved": true
+    },
+    "approx_service_months": 8,
+    "total_balance": 412000,
+    "prior_uan_count": 1,
+    "nomination_filed": true,
+    "months_since_exit": null,
+    "employment_status": "employed"
+  },
+  {
+    "member_id": "demo-004",
+    "display_name": "Dhanush",
+    "masked_uan": "XXXX XXXX 9104",
+    "kyc": {
+      "aadhaar_seeded": true,
+      "pan_linked": true,
+      "bank_verified": true,
+      "bank_ifsc_mismatch": false,
+      "employer_kyc_approved": false
+    },
+    "approx_service_months": 48,
+    "total_balance": 380000,
+    "prior_uan_count": 0,
+    "nomination_filed": true,
+    "months_since_exit": 2,
+    "employment_status": "recently_exited"
+  }
+]

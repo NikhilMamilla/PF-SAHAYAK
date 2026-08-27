@@ -1,0 +1,18 @@
+{
+  "demo-001": {
+    "situation": "All KYC verified — ready to file a typical essential-needs claim.",
+    "thumbnail_status": "READY"
+  },
+  "demo-002": {
+    "situation": "Aadhaar is not linked yet — one clear issue before filing.",
+    "thumbnail_status": "NOT READY"
+  },
+  "demo-003": {
+    "situation": "Several gaps: Aadhaar, bank, short service, and a prior UAN.",
+    "thumbnail_status": "NOT READY"
+  },
+  "demo-004": {
+    "situation": "A rejected claim is on file — employer approval pending.",
+    "thumbnail_status": "REJECTED"
+  }
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "claim_id": "clm-2004",
+    "member_id": "demo-004",
+    "category": "special_circumstances",
+    "stated_reason_category": "unemployment",
+    "requested_amount": 180000,
+    "includes_eps_component": false,
+    "status": "Rejected",
+    "remark_id": "RMK-04",
+    "timeline": ["Submitted", "Under Examination", "Rejected"]
+  }
+]

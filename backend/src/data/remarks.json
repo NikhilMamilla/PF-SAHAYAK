@@ -1,0 +1,74 @@
+[
+  {
+    "remark_id": "RMK-01",
+    "raw_text": "KYC not verified",
+    "plain_language": "Your Aadhaar, PAN, or bank details aren't fully confirmed in EPFO's records yet.",
+    "plain_language_hi": "आपका आधार, PAN या बैंक विवरण अभी EPFO के रिकॉर्ड में पूरी तरह पुष्ट नहीं है।",
+    "fix_steps": ["Go to Profile/KYC", "Check which field shows Not Verified", "Update it and simulate verification"],
+    "fix_steps_hi": ["प्रोफ़ाइल/KYC पर जाएँ", "देखें कौन-सा फ़ील्ड असत्यापित है", "अपडेट करें और सत्यापन सिम्युलेट करें"],
+    "rule_ids": ["R-01", "R-02", "R-03"]
+  },
+  {
+    "remark_id": "RMK-02",
+    "raw_text": "Aadhaar not seeded with UAN",
+    "plain_language": "Your Aadhaar isn't linked to your UAN, which most online claims require.",
+    "plain_language_hi": "आपका आधार आपके UAN से लिंक नहीं है, जबकि अधिकांश ऑनलाइन दावों के लिए यह ज़रूरी है।",
+    "fix_steps": ["Go to Profile/KYC", "Click Update Aadhaar", "Simulate verification"],
+    "fix_steps_hi": ["प्रोफ़ाइल/KYC पर जाएँ", "आधार अपडेट दबाएँ", "सत्यापन सिम्युलेट करें"],
+    "rule_ids": ["R-01"]
+  },
+  {
+    "remark_id": "RMK-03",
+    "raw_text": "Bank account/IFSC mismatch",
+    "plain_language": "The bank details EPFO has on file don't match or can't be verified.",
+    "plain_language_hi": "EPFO के पास दर्ज बैंक विवरण मेल नहीं खाते या सत्यापित नहीं हो पा रहे।",
+    "fix_steps": ["Go to Profile/KYC", "Re-enter bank account number and IFSC", "Simulate verification"],
+    "fix_steps_hi": ["प्रोफ़ाइल/KYC पर जाएँ", "बैंक खाता संख्या और IFSC फिर दर्ज करें", "सत्यापन सिम्युलेट करें"],
+    "rule_ids": ["R-03"]
+  },
+  {
+    "remark_id": "RMK-04",
+    "raw_text": "Employer approval pending",
+    "plain_language": "Your previous/current employer hasn't digitally confirmed your KYC or exit date yet.",
+    "plain_language_hi": "आपके वर्तमान/पिछले नियोक्ता ने अभी डिजिटल रूप से KYC या निकास तिथि की पुष्टि नहीं की है।",
+    "fix_steps": ["Open Profile/KYC", "Review the employer-KYC row (this requirement may not apply in every case)", "Simulate employer confirmation"],
+    "fix_steps_hi": ["प्रोफ़ाइल/KYC खोलें", "नियोक्ता-KYC पंक्ति देखें (यह हर मामले में लागू नहीं हो सकता)", "नियोक्ता पुष्टि सिम्युलेट करें"],
+    "rule_ids": ["R-06"]
+  },
+  {
+    "remark_id": "RMK-05",
+    "raw_text": "Claim type not eligible for current service period",
+    "plain_language": "The withdrawal category you chose needs a minimum service period you haven't completed yet.",
+    "plain_language_hi": "आपने जो निकासी श्रेणी चुनी है, उसके लिए न्यूनतम सेवा अवधि अभी पूरी नहीं हुई है।",
+    "fix_steps": ["Check the 12-month service example rule", "Choose Special Circumstances if it fits", "Recheck readiness"],
+    "fix_steps_hi": ["12 महीने सेवा के उदाहरण नियम की जाँच करें", "यदि लागू हो तो विशेष परिस्थितियाँ चुनें", "पात्रता फिर जाँचें"],
+    "rule_ids": ["R-04"]
+  },
+  {
+    "remark_id": "RMK-06",
+    "raw_text": "Requested amount exceeds permissible limit",
+    "plain_language": "You asked to withdraw more than the 75% cap that keeps 25% in your account.",
+    "plain_language_hi": "आपने 75% की सीमा से अधिक निकालना चाहा है, ताकि खाते में 25% बचा रहे।",
+    "fix_steps": ["Reduce the requested amount", "Or wait until you are eligible for full settlement", "Recheck readiness"],
+    "fix_steps_hi": ["माँगी गई राशि घटाएँ", "या पूर्ण निपटान तक प्रतीक्षा करें", "पात्रता फिर जाँचें"],
+    "rule_ids": ["R-05"]
+  },
+  {
+    "remark_id": "RMK-07",
+    "raw_text": "Signature/document mismatch",
+    "plain_language": "A document you submitted doesn't match EPFO's records (usually relevant for manually-reviewed, not auto-settled, claims).",
+    "plain_language_hi": "आपके जमा दस्तावेज़ EPFO के रिकॉर्ड से मेल नहीं खाते (आमतौर पर मैन्युअल समीक्षा वाले दावों में)।",
+    "fix_steps": ["Open Claim Status", "Re-submit a clear matching copy of the requested document", "This is a simulated document step"],
+    "fix_steps_hi": ["दावा स्थिति खोलें", "माँगे गए दस्तावेज़ की साफ़ प्रति फिर जमा करें", "यह एक सिम्युलेटेड चरण है"],
+    "rule_ids": []
+  },
+  {
+    "remark_id": "RMK-08",
+    "raw_text": "Multiple UAN — transfer pending",
+    "plain_language": "You have PF balances under more than one UAN that haven't been merged.",
+    "plain_language_hi": "आपके पास एक से अधिक UAN में PF शेष हैं जो अभी मिलाए नहीं गए हैं।",
+    "fix_steps": ["Open Transfer", "Start the One Employee One EPF Account flow", "Simulate transfer"],
+    "fix_steps_hi": ["स्थानांतरण खोलें", "वन एम्प्लॉयी वन EPF अकाउंट प्रवाह शुरू करें", "स्थानांतरण सिम्युलेट करें"],
+    "rule_ids": ["R-11"]
+  }
+]
