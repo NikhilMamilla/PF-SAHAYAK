@@ -100,6 +100,37 @@ npm run dev:backend   # standalone Express API (optional)
 
 Firebase setup: [`docs/FIREBASE_SETUP.md`](docs/FIREBASE_SETUP.md)
 
+### Deploy on Firebase Hosting
+
+From the repo root (`firebase.json` and `.firebaserc` are already set for project `pfsahayak`):
+
+```bash
+npm install --prefix frontend
+npm install -g firebase-tools
+firebase login
+npm run deploy
+```
+
+Live URLs after deploy:
+
+- https://pfsahayak.web.app
+- https://pfsahayak.firebaseapp.com
+
+Vite reads `frontend/.env` at **build** time, so keep those keys in place before `npm run deploy`.
+
+### Deploy on Vercel
+
+1. Open [vercel.com/new](https://vercel.com/new) and **Import** this GitHub repo.
+2. Leave **Root Directory** empty (repo root). Build settings are already in `vercel.json`.
+3. Add environment variables from your local `frontend/.env`:
+   - `VITE_FIREBASE_API_KEY`
+   - `VITE_FIREBASE_AUTH_DOMAIN`
+   - `VITE_FIREBASE_PROJECT_ID`
+   - `VITE_FIREBASE_APP_ID`
+   - `VITE_MISTRAL_API_KEY` (optional)
+   - `VITE_MISTRAL_MODEL` = `mistral-small-latest` (optional)
+4. Deploy. Copy the URL, then in Firebase Console → **Authentication** → **Settings** → **Authorized domains**, add the Vercel host (example: `pf-sahayak.vercel.app`).
+
 ---
 
 ## Repository
@@ -110,7 +141,6 @@ backend/      Rule engine, API, tests
 shared/       Shared evaluateClaim() + types
 database/     Postgres schema + seed
 docs/         Research, design tokens, Firebase setup
-api/          Vercel entry
 ```
 
 ---

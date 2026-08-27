@@ -43,6 +43,8 @@ coverage/
 # Hosting
 .vercel
 .netlify
+.firebase
+
 
 # Editors and OS
 .DS_Store
