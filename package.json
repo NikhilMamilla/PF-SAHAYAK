@@ -10,6 +10,6 @@
     "build": "npm run build --prefix frontend",
     "test": "npm test --prefix backend",
     "seed:demo-user": "node backend/scripts/seedDemoUser.js",
-    "deploy": "npm run build --prefix frontend && firebase deploy --only hosting"
+    "deploy": "npm run build --prefix frontend && node scripts/deploy-hosting.mjs"
   }
 }

@@ -102,19 +102,17 @@ Firebase setup: [`docs/FIREBASE_SETUP.md`](docs/FIREBASE_SETUP.md)
 
 ### Deploy on Firebase Hosting
 
-From the repo root (`firebase.json` and `.firebaserc` are already set for project `pfsahayak`):
-
-```bash
-npm install --prefix frontend
-npm install -g firebase-tools
-firebase login
-npm run deploy
-```
-
-Live URLs after deploy:
+The app is live at:
 
 - https://pfsahayak.web.app
 - https://pfsahayak.firebaseapp.com
+
+From the repo root (`firebase.json` and `.firebaserc` target project `pfsahayak`):
+
+```bash
+npm install --prefix frontend
+npm run deploy
+```
 
 Vite reads `frontend/.env` at **build** time, so keep those keys in place before `npm run deploy`.
 
